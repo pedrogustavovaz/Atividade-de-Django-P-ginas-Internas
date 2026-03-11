@@ -1,0 +1,90 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to bottom, #fff3e0, #ffe0b2);
+    color: #333;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #ff9800;
+    color: #fff;
+    text-align: center;
+    padding: 25px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+/* Seção de contato */
+.contato-info {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #fff8e1;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.contato-info ul {
+    list-style: disc inside;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.contato-info li {
+    margin-bottom: 12px;
+}
+
+/* Navegação */
+nav {
+    text-align: center;
+    margin: 30px 0 50px 0;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #e65100;
+    padding: 10px 18px;
+    border: 2px solid #e65100;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #e65100;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+/* Responsivo */
+@media screen and (max-width: 768px) {
+    .contato-info {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+}
